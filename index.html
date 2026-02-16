@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Paye Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Social Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="top-header">
+    <img src="ZRA-logo-01.png.jpeg" alt="ZRA Logo" class="logo-img">
+
+    <nav class="top-nav">
+        <a href="#">About Us</a>
+        <a href="#">Tax Payer Charter</a>
+        <a href="#">Tenders</a>
+        <a href="#">Careers</a>
+        <a href="#">Tutorials</a>
+        <a href="#">Contact Us</a>
+    </nav>
+</header>
+
+<div class="main-nav">
+    <a href="#">HOME</a>
+    <a href="#">REGISTRATIONS</a>
+    <a href="#">BUSINESS</a>
+    <a href="#">CUSTOMS</a>
+    <a href="#">PUBLICATIONS</a>
+    <a href="#">STATISTICS</a>
+    <a href="#">TAX PORTAL</a>
+    <a href="#">TAX TOOLS</a>
+    <a href="#">SMART INVOICE</a>
+    <a href="#">TAXPAYER RELATIONS</a>
+</div>
+
+<div class="background-section">
+    <div class="container">
+        <div class="calculator">
+
+            <h2>Paye Calculator</h2>
+
+            <label for="basicPay">Basic Pay</label>
+            <input type="number" id="basicPay" placeholder="Enter Salary">
+
+            <label for="allowances">Allowances</label>
+            <input type="number" id="allowances" placeholder="Enter allowances">
+
+            <div class="result-row">
+                <span>Gross/Taxable Pay</span>
+                <span id="grossPay">K 0</span>
+            </div>
+
+            <label for="statutory">Statutory Contribution</label>
+            <input type="number" id="statutory" placeholder="Enter contribution">
+
+            <div class="result-row">
+                <span>NAPSA (5%)</span>
+                <span id="napsa">K 0</span>
+            </div>
+
+            <div class="result-row">
+                <span>National Health Insurance</span>
+                <span id="nhima">K 0</span>
+            </div>
+
+            <hr class="light-divider">
+
+            <div class="result-row">
+                <span><strong>Total Contributions</strong></span>
+                <span id="totalContributions">K 0</span>
+            </div>
+
+            <div class="result-row">
+                <span><strong>Total Tax Deductions</strong></span>
+                <span id="taxDeduction">K 0</span>
+            </div>
+
+            <div class="result-row">
+                <span><strong>Total Deductions</strong></span>
+                <span id="totalDeductions">K 0</span>
+            </div>
+
+            <div class="net-salary">
+                <span>Net Salary</span>
+                <span id="netSalary">K 0</span>
+            </div>
+
+            <h3>PAYE TAX COMPUTATION BANDS 2026</h3>
+
+            <table>
+                <tr>
+                    <th>Tax Bands</th>
+                    <th>Chargeable Income</th>
+                    <th>Tax Rate</th>
+                    <th>Tax Due</th>
+                </tr>
+                <tr>
+                    <td>First K5,100.00 @</td>
+                    <td id="band1Income">0</td>
+                    <td>0%</td>
+                    <td id="band1Tax">0</td>
+                </tr>
+                <tr>
+                    <td>Next K5,100.01 but not exceeding K7,100.00</td>
+                    <td id="band2Income">0</td>
+                    <td>20%</td>
+                    <td id="band2Tax">0</td>
+                </tr>
+                <tr>
+                    <td>Next K7,100.01 but not exceeding K9,200.00</td>
+                    <td id="band3Income">0</td>
+                    <td>30%</td>
+                    <td id="band3Tax">0</td>
+                </tr>
+                <tr>
+                    <td>K9,200.01 and Above</td>
+                    <td id="band4Income">0</td>
+                    <td>37%</td>
+                    <td id="band4Tax">0</td>
+                </tr>
+            </table>
+
+            <div class="buttons">
+                <button onclick="clearFields()">Clear</button>
+                <button id="historyBtn">History</button>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<footer class="footer">
+    <div class="footer-columns">
+        <div class="footer-col">
+            <h4>CONTACT US</h4>
+            <p>Plot No 1704 Kalambo Road / Villa Elizabetha, Lusaka</p>
+            <p>4111</p>
+            <p>advice@zra.org.zm</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>OTHER LINKS</h4>
+            <ul>
+                <li>Buy Insurance</li>
+                <li>National Pension Scheme Authority</li>
+                <li>Bank of Zambia (BOZ)</li>
+                <li>Patent and Company Registration Agency</li>
+                <li>Ministry of Finance</li>
+                <li>Ministry of Commerce Trade and Industry</li>
+                <li>Zambia Trade Portal</li>
+                <li>Zambia Development Agency</li>
+                <li>Common Market for Eastern and Southern Africa</li>
+                <li>World Customs Organisation</li>
+                <li>World Trade Organisation</li>
+                <li>Southern African Development Community</li>
+                <li>Organisation for Economic Co-operation and Development</li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>SOCIAL MEDIA</h4>
+            <div class="social-icons">
+                <i class="fab fa-facebook-f"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-linkedin-in"></i>
+                <i class="fab fa-youtube"></i>
+            </div>
+        </div>
+    </div>
+
+    <div class="copyright">
+        © 2026 Zambia Revenue Authority. All rights reserved
+    </div>
+</footer>
+
+<script src="script.js"></script>
+<!-- Animation helper (optional but safe) -->
+<div id="animationTrigger" style="display:none;"></div>
+</body>
+</html>
